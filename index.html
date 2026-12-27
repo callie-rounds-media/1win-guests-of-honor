@@ -307,5 +307,6 @@ const stg=sec.querySelector('.st-stage');stg.style.touchAction='pan-y pinch-zoom
 addEventListener('resize',size);addEventListener('load',size);size();tick()})();
 </script>
 <script>addEventListener('scroll',()=>{const y=scrollY,v=innerHeight;document.getElementById('bar').classList.toggle('past',y>v*.6)},{passive:true})</script>
+<script>addEventListener('load',()=>document.querySelectorAll('img[loading=lazy]').forEach(i=>i.loading='eager'))</script>
 </body>
 </html>
